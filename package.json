@@ -1,0 +1,46 @@
+{
+	"name": "dark-colors-theme",
+	"publisher": "Rafael-Avalos",
+	"displayName": "Multi Material Dark Theme",
+	"description": "Multi Material Dark is a visually appealing dark theme for Visual Studio Code. It offers two variations: Night and Dark, each providing a unique coding experience.",
+	"version": "2.1.4",
+	"engines": {
+		"vscode": "^1.47.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"dark",
+		"theme",
+		"colors"
+	],
+	"icon": "icon.png",
+	"contributes": {
+		"themes": [
+			{
+				"label": "Material Dark Theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Material dark theme-color-theme.json"
+			},
+			{
+				"label": "Material Night Theme",
+				"uiTheme": "vs-dark",
+				"path": "./themes/Material night theme-color-theme.json"
+			}
+		]
+	},
+	"__metadata": {
+		"id": "9bd4e935-9299-4b34-bffb-c00e776f3076",
+		"publisherId": "b9cb246d-25c4-4049-8b5d-74ad2265b5e8",
+		"publisherDisplayName": "Rafael-Avalos",
+		"installedTimestamp": 1780253019670,
+		"targetPlatform": "undefined",
+		"updated": false,
+		"isPreReleaseVersion": false,
+		"hasPreReleaseVersion": false,
+		"pinned": false,
+		"source": "gallery",
+		"size": 1033346
+	}
+}

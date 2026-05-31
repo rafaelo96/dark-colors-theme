@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
 		<Metadata>
-			<Identity Language="en-US" Id="dark-colors-theme" Version="2.1.4" Publisher="Rafael-Avalos" />
+			<Identity Language="en-US" Id="dark-colors-theme" Version="2.2.1" Publisher="Rafael-Avalos" />
 			<DisplayName>Multi Material Dark Theme</DisplayName>
 			<Description xml:space="preserve">Multi Material Dark is a visually appealing dark theme for Visual Studio Code. It offers two variations: Night and Dark, each providing a unique coding experience.</Description>
 			<Tags>dark,theme,colors,color-theme,__web_extension</Tags>

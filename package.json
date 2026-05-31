@@ -3,7 +3,7 @@
 	"publisher": "Rafael-Avalos",
 	"displayName": "Multi Material Dark Theme",
 	"description": "Multi Material Dark is a visually appealing dark theme for Visual Studio Code. It offers two variations: Night and Dark, each providing a unique coding experience.",
-	"version": "2.2.0",
+	"version": "2.2.1",
 	"engines": {
 		"vscode": "^1.47.0"
 	},

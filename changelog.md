@@ -6,4 +6,7 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
-- Initial release
+## [2.2.0] - 2026-05-31
+
+- Updated README image URLs to point to new GitHub repository
+- Published to VS Code Marketplace and Open VSX

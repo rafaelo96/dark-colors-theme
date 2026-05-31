@@ -10,16 +10,16 @@
 
 Dark Theme provides a dark and immersive color scheme with vibrant colors for syntax highlighting. It's perfect for coding sessions during late hours.
 
-![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/master/dark.png)
-![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/master/dark2.png)
+![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/main/dark.png)
+![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/main/dark2.png)
 
 
 ### Night Theme 
 
 Night Theme offers a sleek and modern design with subdued colors, providing a comfortable environment for extended coding sessions.
 
-![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/master/night.png)
-![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/master/night2.png)
+![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/main/night.png)
+![](https://raw.githubusercontent.com/rafaelo96/dark-colors-theme/main/night2.png)
 
 
 

@@ -1888,7 +1888,7 @@
 				"fontStyle": "italic"
 			}
 		},
-	]
+	],
 	"semanticHighlighting": true,
 	"semanticTokenColors": {
 		"class": "#9ECE6A",

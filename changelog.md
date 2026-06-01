@@ -6,6 +6,10 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [2.2.2] - 2026-05-31
+
+- Fixed JSON syntax error (missing comma) in theme files
+
 ## [2.2.1] - 2026-05-31
 
 - Improved both themes with uncommented modern VS Code colors
